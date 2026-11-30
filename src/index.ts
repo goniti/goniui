@@ -86,6 +86,20 @@ export { passwordRuleTests } from './molecules/PasswordStrengthMeter/rules'
 // Sheet (Radix Dialog): `import * as Sheet from 'goniui/sheet'`.
 // Tooltip (Radix): `import * as Tooltip from 'goniui/tooltip'`.
 // FileUpload: `import * as FileUpload from 'goniui/file-upload'`.
+// Combobox — also exposed as its own subpath: `import * as Combobox from 'goniui/combobox'`
+export {
+  Combobox,
+  type ComboboxMultipleProps,
+  type ComboboxOption,
+  type ComboboxProps,
+  type ComboboxSingleProps,
+  comboboxVariants,
+  DEFAULT_SIMILARITY_THRESHOLD,
+  findMostSimilar,
+  levenshteinDistance,
+  normalizeForComparison,
+  similarity,
+} from './molecules/Combobox'
 export { EmptyState, type EmptyStateProps } from './molecules/EmptyState'
 export { PageHeader, type PageHeaderProps } from './molecules/PageHeader'
 export {

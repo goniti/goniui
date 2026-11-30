@@ -78,6 +78,7 @@ Compound components are exposed as namespaces under their own subpath:
 | `goniui/toast`             |
 | `goniui/sheet`             |
 | `goniui/tooltip`           |
+| `goniui/combobox`          |
 | `goniui/list`              |
 | `goniui/data-table`        |
 | `goniui/file-upload`       |
