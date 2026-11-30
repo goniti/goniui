@@ -128,6 +128,10 @@
       "types": "./dist/organisms/DataTable/index.d.ts",
       "import": "./dist/organisms/DataTable/index.js"
     },
+    "./combobox": {
+      "types": "./dist/molecules/Combobox/index.d.ts",
+      "import": "./dist/molecules/Combobox/index.js"
+    },
     "./file-upload": {
       "types": "./dist/molecules/FileUpload/index.d.ts",
       "import": "./dist/molecules/FileUpload/index.js"
